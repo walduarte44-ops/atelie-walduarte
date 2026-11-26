@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ateliê Wal Duarte · Velas, sabonetes e presentes artesanais em Santa Bárbara/MG</title>
+<meta name="description" content="Catálogo do Ateliê Wal Duarte: velas artesanais, sabonetes, difusores, manteiga corporal e presentes de Natal feitos à mão em Santa Bárbara/MG. Peça pelo WhatsApp.">
+<meta property="og:title" content="Ateliê Wal Duarte · O artesanato como refúgio">
+<meta property="og:description" content="Velas, sabonetes, aromas e kits de presente feitos à mão. Escolha no catálogo e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --terra:#8e471d; --caramel:#9b7041; --olive:#7a8457; --gold:#eed491;
+  --cream:#f8f1e4; --sand:#efe3cf; --ink:#3a2314; --muted:#7a6553; --line:#e3d4bd;
+  --serif:'Fraunces', Georgia, serif; --sans:'Jost', 'Futura', 'Trebuchet MS', sans-serif;
+  --leaf:url('fotos/folha.png');
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.eyebrow{font-family:var(--sans);font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.1}
+h2{font-size:clamp(2rem,4.5vw,3rem)}
+h2 em,h1 em{font-style:italic;color:var(--terra)}
+.leaf{display:inline-block;background:currentColor;-webkit-mask:var(--leaf) center/contain no-repeat;mask:var(--leaf) center/contain no-repeat}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(248,241,228,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.brand-logo{height:30px;width:auto;filter:brightness(0) saturate(100%) invert(30%) sepia(52%) saturate(1500%) hue-rotate(352deg) brightness(84%)}
+.menu{display:flex;gap:28px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:400}
+.menu a:hover{color:var(--terra)}
+.bag-btn{position:relative;display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--terra);border-radius:40px;color:var(--terra);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;transition:.2s}
+.bag-btn:hover{background:var(--terra);color:var(--cream)}
+.bag-count{background:var(--terra);color:var(--cream);border-radius:50%;width:20px;height:20px;font-size:.7rem;display:grid;place-items:center}
+.bag-btn:hover .bag-count{background:var(--gold);color:var(--ink)}
+@media(max-width:820px){.menu{display:none}.brand-logo{height:24px}.bag-btn .bag-label{display:none}}
+
+/* hero */
+.hero{background:var(--terra);color:var(--cream);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-60px;width:520px;height:620px;background:var(--gold);opacity:.08;-webkit-mask:var(--leaf) center/contain no-repeat;mask:var(--leaf) center/contain no-repeat;transform:rotate(-14deg)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:80px 0 90px;position:relative}
+.hero .eyebrow{color:var(--gold)}
+.hero h1{font-size:clamp(2.6rem,6.2vw,4.8rem);margin:18px 0 22px}
+.hero h1 em{color:var(--gold)}
+.hero p{font-size:1.1rem;max-width:30em;opacity:.9}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:40px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;transition:.25s}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:#fff3cf;transform:translateY(-2px)}
+.btn-line{border:1px solid rgba(238,212,145,.6);color:var(--gold)}
+.btn-line:hover{background:rgba(238,212,145,.12)}
+.hero-photo{position:relative;justify-self:center;width:min(420px,100%)}
+.hero-photo .arch{border-radius:220px 220px 14px 14px;overflow:hidden;aspect-ratio:4/5;border:1px solid rgba(238,212,145,.5);padding:10px}
+.hero-photo .arch img{width:100%;height:100%;object-fit:cover;border-radius:210px 210px 8px 8px}
+.hero-photo .stamp{position:absolute;left:-34px;bottom:40px;background:var(--cream);color:var(--terra);border-radius:50%;width:118px;height:118px;display:grid;place-items:center;text-align:center;font-family:var(--serif);font-style:italic;font-size:.95rem;line-height:1.2;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr;padding:56px 0 64px;gap:44px}.hero-photo{width:min(330px,88%)}.hero-photo .stamp{left:-16px;width:100px;height:100px;font-size:.85rem}}
+
+/* season strip */
+.season{background:var(--olive);color:var(--cream);overflow:hidden;white-space:nowrap;padding:14px 0}
+.season-track{display:inline-flex;gap:44px;animation:slide 32s linear infinite;font-family:var(--serif);font-style:italic;font-size:1.05rem}
+.season-track span{display:inline-flex;align-items:center;gap:44px}
+.season-track .leaf{width:16px;height:19px;color:var(--gold)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* essence */
+.essence{padding:90px 0 40px}
+.essence-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.ess{border:1px solid var(--line);border-radius:14px;padding:30px 26px;background:#fbf6ec}
+.ess .leaf{width:30px;height:36px;color:var(--caramel);margin-bottom:16px}
+.ess h3{font-size:1.45rem;margin-bottom:8px}
+.ess p{color:var(--muted);font-size:.98rem}
+.center{text-align:center}
+.center .eyebrow{color:var(--caramel)}
+.center h2{margin-top:12px}
+@media(max-width:820px){.essence-grid{grid-template-columns:1fr}}
+
+/* catalog */
+.catalog{padding:70px 0 90px}
+.cat-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.cat-head .eyebrow{color:var(--caramel)}
+.cat-head h2{margin-top:10px}
+.search{position:relative;flex:0 1 320px}
+.search input{width:100%;padding:14px 18px 14px 44px;border:1px solid var(--line);border-radius:40px;background:#fffaf1;font-family:var(--sans);font-size:.95rem;color:var(--ink);outline:none}
+.search input:focus{border-color:var(--caramel)}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--muted)}
+.chips-bar{position:sticky;top:68px;z-index:20;background:var(--cream);padding:18px 0 14px;margin-top:22px;border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:9px 18px;border:1px solid var(--line);border-radius:40px;font-size:.84rem;background:#fffaf1;transition:.2s;white-space:nowrap}
+.chip:hover{border-color:var(--caramel)}
+.chip.on{background:var(--terra);border-color:var(--terra);color:var(--cream)}
+.chip small{opacity:.6;margin-left:4px}
+.result-info{font-size:.85rem;color:var(--muted);margin:22px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 20px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:22px 12px}}
+.card{display:flex;flex-direction:column;animation:fade .4s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.thumb{position:relative;aspect-ratio:4/5;border-radius:12px;overflow:hidden;cursor:pointer}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img,.card:hover .ph .leaf{transform:scale(1.05)}
+.ph{width:100%;height:100%;display:grid;place-items:center;position:relative}
+.ph .leaf{width:38%;height:46%;color:var(--gold);opacity:.75;transition:transform .5s}
+.ph span{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,248,230,.75)}
+.c-kits{background:linear-gradient(150deg,#8e471d,#6e3414)}
+.c-velas{background:linear-gradient(150deg,#9b7041,#7d5730)}
+.c-sabonetes{background:linear-gradient(150deg,#7a8457,#5f6942)}
+.c-splash{background:linear-gradient(150deg,#b07d4a,#8e5f30)}
+.c-cremes{background:linear-gradient(150deg,#a9895c,#86683f)}
+.c-casa{background:linear-gradient(150deg,#6d7650,#525a3a)}
+.c-macrame{background:linear-gradient(150deg,#a3602f,#7f461d)}
+.c-bolsas{background:linear-gradient(150deg,#5b3a24,#432817)}
+.tag{position:absolute;top:10px;left:10px;background:var(--cream);color:var(--terra);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:5px 10px;border-radius:30px}
+.tag.natal{background:var(--gold);color:var(--ink)}
+.tag.black{background:#1d1410;color:var(--gold)}
+.card .cat{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--caramel);margin-top:14px;font-weight:500}
+.card h3{font-size:1.15rem;margin:4px 0 4px;font-weight:400;cursor:pointer}
+.card .desc{font-size:.86rem;color:var(--muted);line-height:1.45;flex:1}
+.card .row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}
+.price{font-family:var(--serif);font-size:1.1rem;color:var(--terra)}
+.price.ask{font-size:.9rem;font-style:italic}
+.add{display:flex;align-items:center;gap:6px;border:1px solid var(--terra);color:var(--terra);border-radius:30px;padding:8px 14px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;transition:.2s}
+.add:hover,.add.done{background:var(--terra);color:var(--cream)}
+select.variant{width:100%;margin-top:10px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fffaf1;font-family:var(--sans);font-size:.82rem;color:var(--ink)}
+@media(max-width:700px){.card .row{flex-direction:column;align-items:stretch}.add{justify-content:center}.card .desc{display:none}}
+.more{display:block;margin:44px auto 0;padding:14px 32px;border:1px solid var(--caramel);border-radius:40px;color:var(--caramel);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.more:hover{background:var(--caramel);color:var(--cream)}
+.empty{text-align:center;padding:60px 0;color:var(--muted);font-family:var(--serif);font-style:italic;font-size:1.2rem}
+
+/* natal */
+.natal-sec{background:#5a1c14;color:var(--cream);padding:84px 0 90px;position:relative;overflow:hidden}
+.natal-sec::before{content:"";position:absolute;left:-90px;top:40px;width:300px;height:360px;background:var(--gold);opacity:.07;-webkit-mask:var(--leaf) center/contain no-repeat;mask:var(--leaf) center/contain no-repeat;transform:rotate(12deg)}
+.natal-sec .eyebrow{color:var(--gold)}
+.natal-sec h2{margin:12px 0 14px}
+.natal-sec h2 em{color:var(--gold)}
+.natal-sec .lead{max-width:34em;opacity:.88;font-size:1.05rem}
+.natal-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px;position:relative}
+.natal-sec .grid{grid-template-columns:repeat(3,1fr);position:relative}
+.natal-sec .card{background:var(--cream);color:var(--ink);border-radius:14px;padding:10px 10px 16px}
+.natal-sec .card .cat{margin-top:12px}
+.natal-sec .card .cat,.natal-sec .card h3,.natal-sec .card .desc,.natal-sec .card .row{padding:0 6px}
+.natal-sec .tag.natal{display:none}
+.natal-note{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.05rem}
+@media(max-width:1000px){.natal-sec .grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.natal-sec{padding:60px 0 64px}.natal-sec .card{padding:6px 6px 12px}}
+
+/* split sections */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.kits-sec{background:var(--sand);padding:90px 0}
+.kits-sec .photo{border-radius:14px;overflow:hidden;aspect-ratio:4/5}
+.kits-sec .photo img{width:100%;height:100%;object-fit:cover}
+.kits-sec .eyebrow,.about .eyebrow{color:var(--caramel)}
+.kits-sec h2,.about h2{margin:12px 0 20px}
+.kits-sec p,.about p{color:var(--muted);font-size:1.03rem;margin-bottom:14px;max-width:32em}
+.kits-sec .btn{margin-top:14px;background:var(--terra);color:var(--cream)}
+.kits-sec .btn:hover{background:#7a3c17}
+.about{padding:100px 0}
+.about .portrait{position:relative;justify-self:center;width:min(400px,100%)}
+.about .portrait img{border-radius:200px 200px 14px 14px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.about .portrait .leaf{position:absolute;right:-30px;bottom:-26px;width:110px;height:130px;color:var(--olive);opacity:.85}
+.quote{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--terra);line-height:1.35;margin:26px 0 0;padding-left:20px;border-left:2px solid var(--gold)}
+@media(max-width:820px){.split{grid-template-columns:1fr;gap:40px}.kits-sec,.about{padding:64px 0}.about .portrait{order:-1;width:min(320px,86%)}}
+
+/* gallery */
+.gallery{padding:0 0 90px}
+.gal{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px;margin-top:36px}
+.gal figure{border-radius:12px;overflow:hidden;height:440px}
+.gal img{width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){.gal{grid-template-columns:1fr 1fr}.gal figure{height:220px}.gal figure:first-child{grid-column:1/-1;height:260px}}
+
+/* how */
+.how{background:var(--olive);color:var(--cream);padding:84px 0}
+.how .eyebrow{color:var(--gold)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px}
+.step{border-top:1px solid rgba(238,212,145,.45);padding-top:22px}
+.step b{font-family:var(--serif);font-weight:300;font-size:2.4rem;color:var(--gold);display:block;line-height:1}
+.step h3{font-size:1.35rem;margin:12px 0 6px}
+.step p{opacity:.85;font-size:.97rem}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+
+/* visit */
+.visit{padding:90px 0}
+.visit-card{background:var(--terra);color:var(--cream);border-radius:20px;padding:56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;position:relative;overflow:hidden}
+.visit-card::after{content:"";position:absolute;right:-50px;bottom:-70px;width:260px;height:310px;background:var(--gold);opacity:.1;-webkit-mask:var(--leaf) center/contain no-repeat;mask:var(--leaf) center/contain no-repeat}
+.visit .eyebrow{color:var(--gold)}
+.visit h2{margin:12px 0 16px}
+.visit h2 em{color:var(--gold)}
+.info{display:flex;flex-direction:column;gap:18px;position:relative;z-index:1}
+.info div{border-bottom:1px solid rgba(238,212,145,.3);padding-bottom:14px}
+.info small{display:block;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.visit-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media(max-width:820px){.visit-card{grid-template-columns:1fr;padding:38px 26px}}
+
+footer{background:var(--ink);color:#d9c9b1;padding:50px 0 34px;text-align:center;font-size:.85rem}
+footer img{height:34px;margin:0 auto 18px;opacity:.95}
+footer .links{display:flex;justify-content:center;gap:22px;margin-bottom:18px;letter-spacing:.12em;text-transform:uppercase;font-size:.74rem}
+footer .links a:hover{color:var(--gold)}
+
+/* float wa */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:45;width:56px;height:56px;border-radius:50%;background:#2f6b45;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25);transition:.2s}
+.wa-float:hover{transform:scale(1.06)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+
+/* drawer */
+.overlay{position:fixed;inset:0;background:rgba(40,22,10,.45);z-index:60;opacity:0;pointer-events:none;transition:.3s}
+.overlay.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:var(--cream);z-index:61;transform:translateX(100%);transition:transform .35s ease;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dr-head{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line)}
+.dr-head h3{font-size:1.6rem}
+.x{font-size:1.6rem;line-height:1;color:var(--muted);padding:4px 8px}
+.dr-body{flex:1;overflow-y:auto;padding:10px 24px}
+.item{display:grid;grid-template-columns:62px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.item .mini{width:62px;height:72px;border-radius:8px;overflow:hidden}
+.item .mini .leaf{width:46%;height:46%}.item .mini .ph span{display:none}
+.item .mini img{width:100%;height:100%;object-fit:cover}
+.item h4{font-family:var(--serif);font-weight:400;font-size:1rem;line-height:1.25}
+.item .v{font-size:.78rem;color:var(--muted)}
+.qty{display:flex;align-items:center;gap:8px;margin-top:6px}
+.qty button{width:26px;height:26px;border:1px solid var(--line);border-radius:50%;font-size:.95rem;display:grid;place-items:center}
+.item .rm{font-size:.72rem;color:var(--muted);text-decoration:underline;margin-top:6px}
+.item .p{font-family:var(--serif);color:var(--terra);text-align:right}
+.dr-empty{text-align:center;padding:60px 10px;color:var(--muted)}
+.dr-empty .leaf{width:60px;height:72px;color:var(--line);margin-bottom:14px}
+.dr-foot{padding:20px 24px 26px;border-top:1px solid var(--line);background:#fbf6ec}
+.dr-foot label{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.dr-foot input[type=text]{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;font-family:var(--sans);font-size:.95rem;margin-bottom:14px}
+.opts{display:flex;gap:8px;margin-bottom:16px}
+.opts button{flex:1;padding:10px 6px;border:1px solid var(--line);border-radius:8px;font-size:.82rem;background:#fff}
+.opts button.on{border-color:var(--terra);background:var(--terra);color:var(--cream)}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.total b{font-family:var(--serif);font-weight:400;font-size:1.5rem;color:var(--terra)}
+.send{width:100%;justify-content:center;background:#2f6b45;color:#fff}
+.send:hover{background:#255838}
+.send[disabled]{opacity:.45;pointer-events:none}
+.note{font-size:.76rem;color:var(--muted);margin-top:10px;text-align:center}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:62;display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:.3s}
+.modal.on{opacity:1;pointer-events:auto}
+.modal-box{background:var(--cream);border-radius:18px;max-width:820px;width:100%;max-height:90vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;position:relative}
+.modal-box .thumb{border-radius:18px 0 0 18px;aspect-ratio:auto;min-height:100%;cursor:default}
+.modal-info{padding:40px 34px}
+.modal-info .cat{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--caramel);font-weight:500}
+.modal-info h3{font-size:2rem;margin:8px 0 12px}
+.modal-info p{color:var(--muted);margin-bottom:16px}
+.modal-info .price{font-size:1.6rem;display:block;margin-bottom:16px}
+.modal-info .add{padding:13px 22px;font-size:.78rem;margin-top:14px}
+.modal .x{position:absolute;top:12px;right:14px;z-index:2;background:var(--cream);border-radius:50%;width:38px;height:38px;display:grid;place-items:center}
+@media(max-width:700px){.modal-box{grid-template-columns:1fr}.modal-box .thumb{border-radius:18px 18px 0 0;aspect-ratio:1}.modal-info{padding:26px 22px 30px}}
+
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,30px);background:var(--ink);color:var(--cream);padding:12px 22px;border-radius:40px;font-size:.88rem;z-index:70;opacity:0;transition:.3s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#topo" aria-label="Ateliê Wal Duarte"><img class="brand-logo" src="fotos/logo.png" alt="Ateliê Wal Duarte"></a>
+    <nav class="menu">
+      <a href="#natal">Natal</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#kits">Presentes</a>
+      <a href="#atelie">O Ateliê</a>
+      <a href="#visite">Visite</a>
+    </nav>
+    <button class="bag-btn" id="openBag" aria-label="Abrir sacola">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="bag-label">Sacola</span><span class="bag-count" id="bagCount">0</span>
+    </button>
+  </div>
+</header>
+
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Ateliê · Santa Bárbara/MG</span>
+      <h1>O artesanato<br>como <em>refúgio</em></h1>
+      <p>Velas, sabonetes, aromas e presentes feitos à mão, com tempo e intenção. Escolha com calma e faça seu pedido direto pelo WhatsApp.</p>
+      <div class="hero-ctas">
+        <a href="#catalogo" class="btn btn-gold">Ver catálogo</a>
+        <a href="#natal" class="btn btn-line">Especial de Natal</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="arch"><img src="fotos/p18.jpg" alt="Vela buquê de rosas do Ateliê Wal Duarte" style="object-position:52% 50%"></div>
+      <div class="stamp">feito<br>à mão</div>
+    </div>
+  </div>
+</section>
+
+<div class="season" aria-label="Destaques da temporada">
+  <div class="season-track" id="seasonTrack"></div>
+</div>
+
+<section class="natal-sec" id="natal">
+  <div class="wrap">
+    <div class="natal-head">
+      <div>
+        <span class="eyebrow">Especial de Natal</span>
+        <h2>Natal é tempo de <em>celebrar</em></h2>
+        <p class="lead">Velas, ornamentos e lembranças feitos à mão para enfeitar a mesa, a árvore e presentear quem você ama.</p>
+      </div>
+      <p class="natal-note">Encomende com antecedência 🎄</p>
+    </div>
+    <div class="grid" id="gridNatal"></div>
+  </div>
+</section>
+
+<section class="essence wrap center">
+  <span class="eyebrow">Essência</span>
+  <h2>Cada peça carrega<br><em>quem a criou</em></h2>
+  <div class="essence-grid">
+    <div class="ess"><i class="leaf"></i><h3>Artesanal</h3><p>Feito à mão, sem pressa. Cada produto nasce no ateliê, com cuidado em cada detalhe.</p></div>
+    <div class="ess"><i class="leaf"></i><h3>Sensorial</h3><p>Aromas, texturas e cores que falam direto aos sentidos e à memória afetiva.</p></div>
+    <div class="ess"><i class="leaf"></i><h3>Terapêutico</h3><p>Um convite à pausa: acender uma vela, sentir um aroma, desacelerar.</p></div>
+  </div>
+</section>
+
+<section class="catalog" id="catalogo">
+  <div class="wrap">
+    <div class="cat-head">
+      <div><span class="eyebrow">Catálogo</span><h2>Escolha o seu <em>refúgio</em></h2></div>
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="q" type="search" placeholder="Buscar produto ou aroma…" autocomplete="off">
+      </label>
+    </div>
+    <div class="chips-bar"><div class="chips" id="chips"></div></div>
+    <p class="result-info" id="info"></p>
+    <div class="grid" id="grid"></div>
+    <button class="more" id="more">Ver mais produtos</button>
+  </div>
+</section>
+
+<section class="kits-sec" id="kits">
+  <div class="wrap split">
+    <div class="photo"><img src="fotos/p19.jpg" alt="Presente do Ateliê Wal Duarte com sacola e manteiga corporal"></div>
+    <div>
+      <span class="eyebrow">Presentes</span>
+      <h2>Presentear é<br><em>cuidar</em></h2>
+      <p>Nossos kits chegam embalados com carinho, prontos para entregar. Combinamos velas, sabonetes, difusores e manteigas para cada pessoa especial.</p>
+      <p>Quer um kit personalizado ou presentes para a sua empresa? Conte para a gente o que imagina e montamos juntos.</p>
+      <a class="btn" id="kitWa" target="_blank" rel="noopener">Montar um kit pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="atelie">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Quem faz</span>
+      <h2>Prazer, eu sou a <em>Wal</em></h2>
+      <p>O Ateliê Wal Duarte nasceu do encontro entre o fazer manual e o bem-estar. Aqui, cada vela é derramada, cada sabonete é cortado e cada kit é montado à mão.</p>
+      <p>Mais do que uma loja, é um espaço para respirar: um lugar que recebe, abraça e convida a desacelerar.</p>
+      <p class="quote">“O fazer manual como cura, e cada criação como um convite à presença.”</p>
+    </div>
+    <div class="portrait"><img src="fotos/wal.jpg" alt="Wal Duarte no ateliê"><i class="leaf"></i></div>
+  </div>
+</section>
+
+<section class="gallery wrap center">
+  <span class="eyebrow">O espaço</span>
+  <h2>Um ateliê para <em>sentir</em></h2>
+  <div class="gal">
+    <figure><img src="fotos/atelie.jpg" alt="Interior do ateliê"></figure>
+    <figure><img src="fotos/p10.jpg" alt="Vela natalina no ateliê"></figure>
+    <figure><img src="fotos/p16.jpg" alt="Difusor de lavanda francesa no ateliê"></figure>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <span class="eyebrow">Como comprar</span>
+    <h2 style="margin-top:12px">Simples como um <em style="color:var(--gold)">bom presente</em></h2>
+    <div class="steps">
+      <div class="step"><b>01</b><h3>Escolha</h3><p>Navegue pelo catálogo, escolha aromas e adicione os produtos à sacola.</p></div>
+      <div class="step"><b>02</b><h3>Envie pelo WhatsApp</h3><p>Seu pedido vai pronto para o nosso WhatsApp. A gente confirma disponibilidade e pagamento.</p></div>
+      <div class="step"><b>03</b><h3>Retire no ateliê</h3><p>Seu pedido fica separado para você retirar no ateliê, no Centro de Santa Bárbara.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit wrap" id="visite">
+  <div class="visit-card">
+    <div style="position:relative;z-index:1">
+      <span class="eyebrow">Visite o ateliê</span>
+      <h2>Venha sentir os <em>aromas</em> de perto</h2>
+      <p style="opacity:.88;max-width:28em">Algumas coisas só se entendem pessoalmente: o perfume no ar, a textura das peças, o tempo que desacelera. Será um prazer receber você.</p>
+      <div class="visit-ctas">
+        <a class="btn btn-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Domingos+Pena+19+Centro+Santa+Barbara+MG">Como chegar</a>
+        <a class="btn btn-line" target="_blank" rel="noopener" href="https://www.instagram.com/atelie.walduarte/">@atelie.walduarte</a>
+      </div>
+    </div>
+    <div class="info">
+      <div><small>Endereço</small>Rua Domingos Pena, 19 · Centro<br>Santa Bárbara · MG</div>
+      <div><small>Horário</small>Terça a sexta · 9h às 18h30<br>Sábado · 9h às 14h</div>
+      <div style="border:none"><small>Pedidos</small><a id="waText" target="_blank" rel="noopener">WhatsApp do ateliê</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="fotos/logo.png" alt="Ateliê Wal Duarte">
+  <div class="links"><a href="#catalogo">Catálogo</a><a href="https://www.instagram.com/atelie.walduarte/" target="_blank" rel="noopener">Instagram</a><a href="#visite">Visite</a></div>
+  <p>© <span id="yr"></span> Ateliê Wal Duarte · Santa Bárbara/MG</p>
+</footer>
+
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.5 10.5 0 0 1-1.7-5.8C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5 2.4 3.6 5.8 5c2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer" id="drawer" aria-label="Sacola">
+  <div class="dr-head"><h3>Sua sacola</h3><button class="x" id="closeBag" aria-label="Fechar">×</button></div>
+  <div class="dr-body" id="bagBody"></div>
+  <div class="dr-foot">
+    <label for="cliente">Seu nome</label>
+    <input type="text" id="cliente" placeholder="Como podemos te chamar?">
+    <p class="note" style="text-align:left;margin:0 0 14px">Retirada no ateliê · Rua Domingos Pena, 19, Centro</p>
+    <div class="total"><span>Total</span><b id="total">R$ 0,00</b></div>
+    <a class="btn send" id="send" target="_blank" rel="noopener">Enviar pedido pelo WhatsApp</a>
+    <p class="note">Confirmamos disponibilidade, aromas e pagamento pelo WhatsApp.</p>
+  </div>
+</aside>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box" id="modalBox"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* =========================================================
+   CONFIGURAÇÃO — edite aqui
+   ========================================================= */
+const WHATSAPP = '553189862034'; // ← número do ateliê: 55 + DDD + número, só dígitos
+
+const CATEGORIAS = {
+  natal:'Natal', velas:'Velas', casa:'Casa & aromas', banho:'Banho & corpo', kids:'Kids & Baby'
+};
+
+/* Produtos. preco: número (ex.: 89.9) ou null = "Consulte".
+   tag: 'Natal', 'Novo' ou 'Mais vendido' (opcional). variantes: aromas/cores (opcional). */
+const PRODUTOS = [
+  {id:'n1', nome:'Ornamento Natalino Xadrez', cat:'natal', preco:59.9, tag:'Natal', img:'fotos/p03.jpg', desc:'Bola natalina em lata xadrez, com a frase "Natal é Tempo de Celebrar" e fita para pendurar. Pronta para presentear.'},
+  {id:'n2', nome:'Vela Feliz Natal em Lata', cat:'natal', preco:49.9, tag:'Natal', img:'fotos/p04.jpg', desc:'Vela artesanal em lata com rótulo natalino ilustrado.'},
+  {id:'n3', nome:'Terrário Natalino', cat:'natal', preco:159.9, tag:'Natal', img:'fotos/p11.jpg', desc:'Pote de vidro com cenário de neve, pinheiro, pinha e Papai Noel. Um enfeite que vira presente.'},
+  {id:'n5', nome:'Vela Bola Rubi na Cúpula', cat:'natal', preco:34.9, tag:'Natal', img:'fotos/p10.jpg', desc:'Vela em formato de bola natalina com detalhes dourados, protegida em cúpula transparente.'},
+  {id:'n7', nome:'Sabonete Líquido Floco de Neve 300 ml', cat:'natal', preco:59.9, tag:'Natal', img:'fotos/p15.jpg', desc:'Frasco em formato de floco de neve com válvula pump e tag "Feliz Natal".'},
+  {id:'n9', nome:'Pinhas Natalinas', cat:'natal', preco:null, tag:'Natal', img:'fotos/p14.jpg', desc:'Pinhas em vários tamanhos para decorar a mesa e a árvore.'},
+  {id:'n10', nome:'Vela Feliz Natal · Pote com Alça', cat:'natal', preco:null, tag:'Natal', img:'fotos/q02.jpg', desc:'Vela em pote de vidro gomado com alça, laço de juta e tag "Feliz Natal". Seis cores.', variantes:['Rosê','Cristal','Azul','Verde','Vermelha','Âmbar']},
+  {id:'n11', nome:'Velas Pinheiro Nevado', cat:'natal', preco:null, tag:'Natal', img:'fotos/q09.jpg', desc:'Velas em formato de pinheiro com acabamento nevado, em tons de verde e tamanhos variados.'},
+  {id:'n12', nome:'Sabonete Floco de Neve', cat:'kids', preco:20, img:'fotos/q13.jpg', desc:'Sabonete artesanal em barra no formato de floco de neve, com brilho. Da linha Kids.'},
+  {id:'n13', nome:'Sabonete Líquido Feliz Natal 150 ml', cat:'natal', preco:39.9, tag:'Natal', img:'fotos/r04.jpg', desc:'Sabonete líquido vermelho com brilho, em frasco quadrado com válvula dourada e pingente de franja.'},
+  {id:'v1', nome:'Vela Artesanal na Cúpula', cat:'velas', preco:59.9, img:'fotos/p07.jpg', desc:'Vela artesanal em copo de vidro com cúpula (cloche) de vidro. Disponível em três tamanhos.', variantes:[['P',59.9],['M',79.9],['G',129.9]]},
+  {id:'v2', nome:'Vela Tangerina com Pavio de Madeira', cat:'velas', preco:89.9, img:'fotos/p08.jpg', desc:'Vela artesanal de tangerina em copo de vidro, com topo decorado e pavio de madeira.'},
+  {id:'v3', nome:'Vela Buquê de Rosas', cat:'velas', preco:349, tag:'Novo', img:'fotos/p18.jpg', desc:'Vela em pote de vidro coberta por rosas e tulipas esculpidas em cera.'},
+  {id:'v4', nome:'Vela de Massagem', cat:'velas', preco:79.9, img:'fotos/p17.jpg', desc:'Vela artesanal em lata dourada com tampa. Derrete em óleo morno para massagem.'},
+  {id:'c1', nome:'Difusor de Aromas', cat:'casa', preco:49.9, img:'fotos/p01.jpg', desc:'Difusor em frasco de vidro lapidado, com laço e pingente de folha dourada. Três tamanhos.', variantes:[['100 ml',49.9],['150 ml',69.9],['500 ml',139]]},
+  {id:'c2', nome:'Difusor e Sabonete Líquido Degradê', cat:'casa', preco:null, img:'fotos/p05.jpg', desc:'Frascos degradê com tampa dourada e cordão, para lavabo e ambientes. Vendidos separadamente.', variantes:[['Difusor',99.9],['Sabonete líquido',79.9]]},
+  {id:'c3', nome:'Lavanda Francesa · Difusor e Sabonete Líquido', cat:'casa', preco:119.9, tag:'Black Friday', img:'fotos/p16.jpg', desc:'Dupla com aroma de lavanda francesa, em frascos lapidados com pingentes. Preço especial de Black Friday.'},
+  {id:'c4', nome:'Geleia de Banho · Pote Colmeia', cat:'banho', preco:76.9, img:'fotos/p06.jpg', desc:'Geleia de banho em pote de vidro no formato de colmeia, com corrente e pingente de abelha dourada. Um presente lindo.'},
+  {id:'b1', nome:'Sabonetes Artesanais · 3 por R$ 40', cat:'banho', preco:40, tag:'Black Friday', img:'fotos/p02.jpg', desc:'Leve 3 sabonetes feitos à mão por R$ 40 na Black Friday. Escolha um aroma aqui ou combine aromas diferentes pelo WhatsApp.', sabores:['Bergamota','Aqua Flower','Limão Siciliano e Lima Pérsia','Pitaya','Flor de Cerejeira com Pimenta Rosa','Jasmim','Summer Home','Perfume das Fadas','Laranja Lima','Chá Branco','Alecrim','Mel com Extrato de Própolis','Lavanda e Alecrim','Brisa do Mar','Karma Gold']},
+  {id:'v5', nome:'Vela Pote Trabalhado com Tampa', cat:'velas', preco:35.9, img:'fotos/q18.jpg', desc:'Vela em pote de vidro com relevo e tampa metálica estampada.', variantes:['Vermelha','Âmbar','Roxa']},
+  {id:'v6', nome:'Vela Rosas com Pavio de Madeira', cat:'velas', preco:239, tag:'Novo', img:'fotos/q14.jpg', desc:'Vela coberta por rosas esculpidas em cera, com três pavios de madeira.'},
+  {id:'c5', nome:'Difusor Botânico Chá Branco', cat:'casa', preco:99.9, img:'fotos/q04.jpg', desc:'Difusor de ambiente com flores dentro do frasco, tampa de madeira e pingente de franja.'},
+  {id:'c6', nome:'Chá Branco · Difusor e Sabonete Líquido', cat:'casa', preco:null, img:'fotos/q06.jpg', desc:'Coleção botânica em frascos ovais, com cordão e pingente de folha dourada. Vendidos separadamente.', variantes:[['Difusor',99.9],['Sabonete líquido',79.9]]},
+  {id:'c7', nome:'Flor de Cereja com Pimenta Rosa · Difusor e Sabonete Líquido', cat:'casa', preco:null, img:'fotos/q07.jpg', desc:'Coleção botânica com aroma floral e um toque de pimenta rosa. Vendidos separadamente.', variantes:[['Difusor',99.9],['Sabonete líquido',79.9]]},
+  {id:'c8', nome:'Home Spray · Coleção Botânica', cat:'casa', preco:42.9, img:'fotos/q05.jpg', desc:'Home spray para ambientes, roupas de cama e tecidos.', variantes:['Flor de Cereja com Pimenta Rosa','Summer Home']},
+  {id:'c10', nome:'Essência Baby · Difusor 240 ml', cat:'kids', preco:79.9, img:'fotos/q08.jpg', desc:'Difusor com fragrância suave de bebê, em frasco com tampa de madeira.'},
+  {id:'c11', nome:'Coleção Âmbar', cat:'casa', preco:null, img:'fotos/q11.jpg', desc:'Vela artesanal e difusores em frascos âmbar. Para o difusor grande, consulte o valor.', variantes:[['Vela artesanal',69.9],['Difusor pequeno',49.9]]},
+  {id:'c13', nome:'Passa Fácil', cat:'casa', preco:39.9, tag:'Novo', img:'fotos/r06.jpg', desc:'Água perfumada para passar roupas, em frasco com spray de névoa contínua. Deixa os tecidos macios e com o aroma do ateliê.'},
+  {id:'c12', nome:'Sachê Perfumado · 3 unidades', cat:'casa', preco:45, img:'fotos/q12.jpg', desc:'Pacote com 3 sachês em tecido estampado com cordão dourado, para gavetas, armários e lembrancinhas.'},
+  {id:'b2', nome:'Manteiga Corporal 200 g', cat:'banho', preco:69.9, img:'fotos/q10.jpg', desc:'Manteiga corporal em pote de 200 g.', variantes:['Mademoiselle','Brisa de Chá e Cítricos']},
+  {id:'b3', nome:'Hidratante Corporal Mademoiselle 200 g', cat:'banho', preco:59.9, img:'fotos/q19.jpg', desc:'Hidratante corporal feito artesanalmente, em frasco com válvula dourada.'},
+  {id:'b4', nome:'Body Splash', cat:'banho', preco:null, img:'fotos/q20.jpg', desc:'Body splash do ateliê, em vários aromas.', sabores:['Feroz','Barra de Ouro','Bela Vida','Ameer Wood','Mademoiselle','Aura Atheri','Paradoxal','Sweet Catarina','P. Parfum','Neroli Vetiver','Brisa de Chá','Island Home','Perfume das Fadas e Princesas']},
+  {id:'b5', nome:'Sabonete Líquido Baby 240 ml', cat:'kids', preco:59.9, img:'fotos/q01.jpg', desc:'Sabonete líquido com aroma suave de bebê, em frasco com válvula de madeira.'},
+  {id:'b6', nome:'Geleia para Banho', cat:'banho', preco:29.9, img:'fotos/r02.jpg', desc:'Hidratação e perfume que acolhe. Sensação de frescor e bem-estar no banho.', variantes:[['100 ml',29.9],['200 ml',49.9],['300 ml',59.9]], sabores:['Jabuticaba','Maracujá','Mel','Pêssego','Pitaya']},
+  {id:'b10', nome:'Escalda-pés de Lavanda', cat:'banho', preco:12.9, img:'fotos/r05.jpg', desc:'Sais com flores de lavanda para um escalda-pés relaxante. 100% artesanal.'},
+  {id:'b11', nome:'Óleo Corporal Pós-Banho 150 ml', cat:'banho', preco:132.9, tag:'Novo', img:'fotos/r03.jpg', desc:'Hidrata, nutre e deixa a pele macia e perfumada. 100% artesanal.'},
+  {id:'b9', nome:'Body Splash Princesas e Fadas 200 ml', cat:'kids', preco:69.9, tag:'Novo', img:'fotos/r01.jpg', desc:'Fragrância suave para o dia a dia das pequenas. 100% artesanal.'},
+  {id:'b7', nome:'Sais de Banho Limão Siciliano', cat:'banho', preco:29.9, img:'fotos/q17.jpg', desc:'Sais de banho 100% artesanais em pote de vidro com rolha.'},
+  {id:'b8', nome:'Cacho de Sabonetes Tulipa', cat:'banho', preco:42.9, tag:'Novo', img:'fotos/q15.jpg', desc:'Sabonetes em formato de tulipa presos em cordão de juta, para pendurar na torneira.'},
+];
+
+const SEASON = ['Black Friday no ateliê','Kits de Natal feitos à mão','Peça pelo WhatsApp','Retire no ateliê, no Centro de Santa Bárbara'];
+/* ========================================================= */
+
+const $=s=>document.querySelector(s);
+const fmt=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const wa=t=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+const PAGE=12;
+let filtro='todos', busca='', limite=PAGE, entrega='Retirar no ateliê';
+let sacola=[];
+try{sacola=JSON.parse(localStorage.getItem('wd_sacola')||'[]')}catch(e){sacola=[]}
+const salvar=()=>{try{localStorage.setItem('wd_sacola',JSON.stringify(sacola))}catch(e){}};
+
+function imgHTML(p){
+  return p.img ? `<img src="${p.img}" alt="${p.nome}" loading="lazy">`
+    : `<div class="ph c-${p.cat}"><i class="leaf"></i><span>${CATEGORIAS[p.cat]}</span></div>`;
+}
+const vNome=v=>Array.isArray(v)?v[0]:v;
+const vOpt=v=>`<option value="${vNome(v)}">${vNome(v)}${Array.isArray(v)?' · '+fmt(v[1]):''}</option>`;
+function vPreco(p,v){if(p.variantes&&v){const f=p.variantes.find(x=>v===vNome(x)||v.startsWith(vNome(x)+' · '));if(f&&Array.isArray(f))return f[1]}return p.preco}
+function minPreco(p){const vs=(p.variantes||[]).filter(Array.isArray).map(x=>x[1]);return vs.length?Math.min(...vs):p.preco}
+function precoHTML(p){const m=minPreco(p);if(m==null)return'<span class="price ask">Consulte</span>';const multi=(p.variantes||[]).some(Array.isArray);return `<span class="price">${multi?'<small style="font-size:.7em;font-style:italic">a partir de </small>':''}${fmt(m)}</span>`}
+
+/* season strip */
+(function(){const t=SEASON.map(s=>`<span>${s}<i class="leaf"></i></span>`).join('');$('#seasonTrack').innerHTML=t+t+t+t})();
+
+/* chips */
+function renderChips(){
+  const base=PRODUTOS.filter(p=>p.cat!=='natal');const cont={todos:base.length};base.forEach(p=>cont[p.cat]=(cont[p.cat]||0)+1);
+  const lista=[['todos','Todos'],...Object.entries(CATEGORIAS).filter(([k])=>cont[k])];
+  $('#chips').innerHTML=lista.map(([k,n])=>`<button class="chip ${k===filtro?'on':''}" data-k="${k}">${n}<small>${cont[k]}</small></button>`).join('');
+}
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filtro=b.dataset.k;limite=PAGE;renderChips();render()});
+$('#q').addEventListener('input',e=>{busca=e.target.value.trim().toLowerCase();limite=PAGE;render()});
+
+function filtrados(){
+  const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+  const q=norm(busca);
+  const ordem=Object.keys(CATEGORIAS);
+  return PRODUTOS.filter(p=>p.cat!=='natal'&&(filtro==='todos'||p.cat===filtro)&&(!q||norm([p.nome,p.desc,CATEGORIAS[p.cat],...(p.variantes||[]).map(vNome),...(p.sabores||[])].join(' ')).includes(q))).sort((a,b)=>ordem.indexOf(a.cat)-ordem.indexOf(b.cat));
+}
+function render(){
+  const lst=filtrados(), vis=lst.slice(0,limite);
+  $('#info').textContent=lst.length?`${lst.length} ${lst.length===1?'produto':'produtos'}${filtro!=='todos'?' em '+CATEGORIAS[filtro]:''}`:'';
+  $('#grid').innerHTML=vis.length?vis.map(card).join(''):`<div class="empty" style="grid-column:1/-1">Nenhum produto encontrado. Que tal pedir pelo WhatsApp?</div>`;
+  $('#more').style.display=lst.length>limite?'block':'none';
+}
+function card(p){
+  const sel=(p.variantes?`<select class="variant" data-id="${p.id}" aria-label="Escolha a opção">${p.variantes.map(vOpt).join('')}</select>`:'')+(p.sabores?`<select class="variant sabor" aria-label="Escolha o aroma"><option value="">Aroma / sabor…</option>${p.sabores.map(x=>`<option>${x}</option>`).join('')}</select>`:'');
+  return `<article class="card">
+    <div class="thumb" data-open="${p.id}">${imgHTML(p)}${p.tag?`<span class="tag ${p.tag==='Natal'?'natal':p.tag==='Black Friday'?'black':''}">${p.tag}</span>`:''}</div>
+    <span class="cat">${CATEGORIAS[p.cat]}</span>
+    <h3 data-open="${p.id}">${p.nome}</h3>
+    <p class="desc">${p.desc||''}</p>${sel}
+    <div class="row">${precoHTML(p)}<button class="add" data-add="${p.id}">+ Sacola</button></div>
+  </article>`;
+}
+$('#more').addEventListener('click',()=>{limite+=PAGE;render()});
+
+/* add / open */
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-add]');
+  if(a){const id=a.dataset.add;const scope=a.closest('.card,.modal-info');const s=scope&&scope.querySelector('select.variant:not(.sabor)');const sb=scope&&scope.querySelector('select.sabor');adicionar(id,[s?s.value:'',sb?sb.value:''].filter(Boolean).join(' · '));a.classList.add('done');a.textContent='✓ Adicionado';setTimeout(()=>{a.classList.remove('done');a.textContent='+ Sacola'},1400);return}
+  const o=e.target.closest('[data-open]');if(o)abrirModal(o.dataset.open);
+});
+function adicionar(id,v){
+  const it=sacola.find(i=>i.id===id&&i.v===v);
+  it?it.q++:sacola.push({id,v,q:1});salvar();atualizar();
+  const p=PRODUTOS.find(x=>x.id===id);toast(`${p.nome} na sacola`);
+}
+function abrirModal(id){
+  const p=PRODUTOS.find(x=>x.id===id);
+  $('#modalBox').innerHTML=`<button class="x" data-close aria-label="Fechar">×</button>
+    <div class="thumb">${imgHTML(p)}</div>
+    <div class="modal-info"><span class="cat">${CATEGORIAS[p.cat]}</span><h3>${p.nome}</h3><p>${p.desc||''}</p>${minPreco(p)==null?'<span class="price ask">Valor sob consulta</span>':precoHTML(p)}
+    ${p.variantes?`<label style="font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)">Aroma / opção</label><select class="variant">${p.variantes.map(vOpt).join('')}</select>`:''}
+    ${p.sabores?`<select class="variant sabor" aria-label="Escolha o aroma"><option value="">Aroma / sabor…</option>${p.sabores.map(x=>`<option>${x}</option>`).join('')}</select>`:''}
+    <button class="add" data-add="${p.id}">+ Sacola</button></div>`;
+  $('#modal').classList.add('on');
+}
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'||e.target.closest('[data-close]'))$('#modal').classList.remove('on')});
+
+/* bag */
+function atualizar(){
+  const n=sacola.reduce((s,i)=>s+i.q,0);$('#bagCount').textContent=n;
+  if(!sacola.length){$('#bagBody').innerHTML=`<div class="dr-empty"><i class="leaf"></i><p>Sua sacola está vazia.<br>Escolha seus produtos no catálogo.</p></div>`}
+  else $('#bagBody').innerHTML=sacola.map((i,k)=>{const p=PRODUTOS.find(x=>x.id===i.id);if(!p)return'';
+    return `<div class="item"><div class="mini">${imgHTML(p)}</div><div><h4>${p.nome}</h4>${i.v?`<div class="v">${i.v}</div>`:''}
+      <div class="qty"><button data-q="${k}" data-d="-1">−</button><span>${i.q}</span><button data-q="${k}" data-d="1">+</button></div>
+      <button class="rm" data-rm="${k}">remover</button></div><div class="p">${vPreco(p,i.v)==null?'<i style="font-size:.85rem">consulte</i>':fmt(vPreco(p,i.v)*i.q)}</div></div>`}).join('');
+  const tot=sacola.reduce((s,i)=>{const p=PRODUTOS.find(x=>x.id===i.id);const u=p?vPreco(p,i.v):null;return s+(u?u*i.q:0)},0);
+  const temConsulta=sacola.some(i=>{const p=PRODUTOS.find(x=>x.id===i.id);return p&&vPreco(p,i.v)==null});
+  $('#total').textContent=tot?fmt(tot)+(temConsulta?' +':''):(sacola.length?'A confirmar':fmt(0));
+  $('#send').toggleAttribute('disabled',!sacola.length);
+  $('#send').href=wa(mensagem(tot,temConsulta));
+}
+function mensagem(tot,temConsulta){
+  const nome=$('#cliente').value.trim();
+  const linhas=sacola.map(i=>{const p=PRODUTOS.find(x=>x.id===i.id);return `• ${i.q}x ${p.nome}${i.v?' ('+i.v+')':''}${vPreco(p,i.v)!=null?' · '+fmt(vPreco(p,i.v)*i.q):' · consultar valor'}`});
+  return `Olá, Ateliê Wal Duarte! Gostaria de fazer este pedido:\n\n${linhas.join('\n')}\n\n${tot?'Total estimado: '+fmt(tot)+(temConsulta?' + itens a consultar':''):'Pode me passar os valores?'}\nEntrega: ${entrega}${nome?'\nNome: '+nome:''}`;
+}
+$('#bagBody').addEventListener('click',e=>{
+  const q=e.target.closest('[data-q]'),r=e.target.closest('[data-rm]');
+  if(q){const i=sacola[q.dataset.q];i.q+=+q.dataset.d;if(i.q<1)sacola.splice(q.dataset.q,1)}
+  if(r)sacola.splice(r.dataset.rm,1);
+  if(q||r){salvar();atualizar()}
+});
+
+$('#cliente').addEventListener('input',atualizar);
+const abrir=()=>{$('#drawer').classList.add('on');$('#overlay').classList.add('on')};
+const fechar=()=>{$('#drawer').classList.remove('on');$('#overlay').classList.remove('on')};
+$('#openBag').addEventListener('click',abrir);$('#closeBag').addEventListener('click',fechar);$('#overlay').addEventListener('click',fechar);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){fechar();$('#modal').classList.remove('on')}});
+
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),1800)}
+
+/* links */
+$('#waFloat').href=wa('Olá, Ateliê Wal Duarte! Vim pelo site e gostaria de mais informações.');
+$('#waText').href=$('#waFloat').href;
+$('#kitWa').href=wa('Olá! Gostaria de montar um kit de presente personalizado.');
+$('#yr').textContent=new Date().getFullYear();
+
+$('#gridNatal').innerHTML=PRODUTOS.filter(p=>p.cat==='natal').map(card).join('');
+renderChips();render();atualizar();
+</script>
+</body>
+</html>
