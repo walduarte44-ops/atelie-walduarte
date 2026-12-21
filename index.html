@@ -472,6 +472,7 @@ const PRODUTOS = [
   {id:'v10', nome:'Vela Nossa Senhora', cat:'velas', preco:79.9, img:'fotos/s09.jpg', desc:'Vela esculpida em cera com a imagem de Nossa Senhora. Feita sob encomenda.'},
   {id:'c14', nome:'Difusor Ocean Blue 300 ml', cat:'casa', preco:99.9, img:'fotos/s07.jpg', desc:'Difusor em frasco de vidro trabalhado, com laço de cetim.'},
   {id:'c15', nome:'Difusor Ateliê WD · Frasco Quadrado', cat:'casa', preco:119.9, img:'fotos/s05.jpg', desc:'Difusor em frasco de vidro quadrado com tampa dourada e laço de cetim.'},
+  {id:'c18', nome:'Difusor Ateliê WD · Frasco Arco', cat:'casa', preco:99.9, img:'fotos/u07.jpg', desc:'Difusor em frasco de vidro em formato de arco, com tampa dourada, laço de cetim e pingente.'},
   {id:'c16', nome:'Difusor Vidro Magnólia', cat:'casa', preco:89.9, img:'fotos/s18.jpg', desc:'Difusor em frasco lapidado com laço de cetim e pingente de folha dourada.', variantes:[['250 ml',89.9],['500 ml',149.9]]},
   {id:'c17', nome:'Difusor e Sabonete Líquido · Frasco Quadrado', cat:'casa', preco:59.9, img:'fotos/t01.jpg', desc:'Frascos quadrados com cordão e pingente de folha. Vendidos separadamente.', variantes:[['Sabonete líquido',59.9],['Difusor',79.9]]},
   {id:'v11', nome:'Vela Âmbar Canelada', cat:'velas', preco:null, tag:'Novo', img:'fotos/u03.jpg', desc:'Vela artesanal em copo âmbar canelado. Os fósforos "Acenda Sua Luz" da foto são vendidos separadamente. Consulte o valor da vela.'},
@@ -484,7 +485,7 @@ const PRODUTOS = [
   {id:'b1', nome:'Sabonete Artesanal em Barra', cat:'banho', preco:20, img:'fotos/p02.jpg', desc:'Sabonete feito à mão, em vários aromas. Preço por unidade.', sabores:['Bergamota','Aqua Flower','Limão Siciliano e Lima Pérsia','Pitaya','Flor de Cerejeira com Pimenta Rosa','Jasmim','Summer Home','Perfume das Fadas','Laranja Lima','Chá Branco','Alecrim','Mel com Extrato de Própolis','Lavanda e Alecrim','Brisa do Mar','Karma Gold']},
   {id:'v5', nome:'Vela Pote Trabalhado com Tampa', cat:'velas', preco:35.9, img:'fotos/q18.jpg', desc:'Vela em pote de vidro com relevo e tampa metálica estampada.', variantes:['Âmbar','Roxa']},
   {id:'v6', nome:'Vela Rosas com Pavio de Madeira', cat:'velas', preco:239, tag:'Novo', img:'fotos/q14.jpg', desc:'Vela coberta por rosas esculpidas em cera, com três pavios de madeira.'},
-  {id:'c5', nome:'Difusor Botânico Chá Branco', cat:'casa', preco:99.9, img:'fotos/q04.jpg', desc:'Difusor de ambiente com flores dentro do frasco, tampa de madeira e pingente de franja.'},
+  {id:'c5', nome:'Difusor Botânico Chá Branco', cat:'casa', preco:275, img:'fotos/q04.jpg', desc:'Difusor de ambiente com flores dentro do frasco, tampa de madeira e pingente de franja.'},
   {id:'c6', nome:'Chá Branco · Difusor e Sabonete Líquido', cat:'casa', preco:null, img:'fotos/q06.jpg', desc:'Coleção botânica em frascos ovais, com cordão e pingente de folha dourada. Vendidos separadamente.', variantes:[['Difusor',99.9],['Sabonete líquido',79.9]]},
   {id:'c7', nome:'Flor de Cereja com Pimenta Rosa · Difusor e Sabonete Líquido', cat:'casa', preco:null, img:'fotos/q07.jpg', desc:'Coleção botânica com aroma floral e um toque de pimenta rosa. Vendidos separadamente.', variantes:[['Difusor',99.9],['Sabonete líquido',79.9]]},
   {id:'c8', nome:'Home Spray · Coleção Botânica', cat:'casa', preco:42.9, img:'fotos/q05.jpg', desc:'Home spray para ambientes, roupas de cama e tecidos.', variantes:['Flor de Cereja com Pimenta Rosa','Summer Home']},
@@ -497,9 +498,11 @@ const PRODUTOS = [
   {id:'b4', nome:'Body Splash', cat:'banho', preco:null, img:'fotos/q20.jpg', desc:'Body splash do ateliê, em vários aromas.', sabores:['Azzaro','Feroz','Polo Parfum','Barra de Ouro','Bela Vida','Hacivat Fresh','Two One Two','Ameer Wood','Light Blue','Mademoiselle','English Pear',"J'adore",'Aura Atheri','Paradoxal','Sweet Catarina','P. Parfum','Perfume das Fadas e Princesas','Neroli Vetiver','Gio Baby','Brisa de Chá','Island Home']},
   {id:'b5', nome:'Sabonete Líquido Baby 240 ml', cat:'kids', preco:59.9, img:'fotos/q01.jpg', desc:'Sabonete líquido com aroma suave de bebê, em frasco com válvula de madeira.'},
   {id:'b6', nome:'Geleia para Banho', cat:'banho', preco:29.9, img:'fotos/r02.jpg', desc:'Hidratação e perfume que acolhe. Sensação de frescor e bem-estar no banho.', variantes:[['100 ml',29.9],['200 ml',49.9],['300 ml',59.9]], sabores:['Jabuticaba','Maracujá','Mel','Pêssego','Pitaya']},
+  {id:'b12', nome:'Cacho de Sabonetes Uva', cat:'banho', preco:64.9, tag:'Novo', img:'fotos/u08.jpg', desc:'Sabonetes em formato de uva presos em cordão, para pendurar na torneira ou no box. Vem em tubo transparente, pronto para presentear.', variantes:['Verde','Vermelho']},
   {id:'b10', nome:'Escalda-pés de Lavanda', cat:'banho', preco:12.9, img:'fotos/r05.jpg', desc:'Sais com flores de lavanda para um escalda-pés relaxante. 100% artesanal.'},
   {id:'b11', nome:'Óleo Corporal Pós-Banho 150 ml', cat:'banho', preco:132.9, tag:'Novo', img:'fotos/r03.jpg', desc:'Hidrata, nutre e deixa a pele macia e perfumada. 100% artesanal.'},
   {id:'b9', nome:'Body Splash Princesas e Fadas 200 ml', cat:'kids', preco:69.9, tag:'Novo', img:'fotos/r01.jpg', desc:'Fragrância suave para o dia a dia das pequenas. 100% artesanal.'},
+  {id:'b13', nome:'Sais de Banho Capim Dourado', cat:'banho', preco:null, img:'fotos/u09.jpg', desc:'Sais de banho 100% artesanais em pote de vidro com rolha, perfume de capim dourado.', variantes:[['Pequeno',19.9],['Grande',29.9]]},
   {id:'b7', nome:'Sais de Banho Limão Siciliano', cat:'banho', preco:29.9, img:'fotos/q17.jpg', desc:'Sais de banho 100% artesanais em pote de vidro com rolha.'},
 ];
 
